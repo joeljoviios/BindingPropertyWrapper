@@ -14,7 +14,7 @@
  Why?: To avoid confusion, to avoid two sources of truth and to keep ui predictable.
  So how does the child change parent data then
  Answer is @Binding.
- @Binding allows a child view to read and modify state that is owned by its parent. It maintains a single source of truth while enabling two-way data flow between views.
+ @Binding allows a child view to read and modify state that is owned by its parent. It maintains a single source of truth while enabling two-way data flow between views
  */
 
 import SwiftUI

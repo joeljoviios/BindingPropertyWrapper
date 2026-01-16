@@ -11,7 +11,6 @@ import SwiftUI
 struct BindingPropertyWrapperApp: App {
     var body: some Scene {
         WindowGroup {
-//            ContentView()
             LoginParentView()
         }
     }
